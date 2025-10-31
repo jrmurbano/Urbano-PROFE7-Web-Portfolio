@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Projects — Jean Roshan Urbano</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header fixed-top" role="banner">
+      <div class="container-fluid px-4">
+        <nav class="navbar navbar-expand-lg p-0" aria-label="Primary navigation">
+          <div class="d-flex align-items-center gap-2 flex-grow-1">
+            <a class="navbar-brand d-flex align-items-center p-0" href="index.html" aria-label="Home">
+              <div class="logo rounded-circle d-flex align-items-center justify-content-center" aria-hidden="true">
+                <svg width="44" height="44" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <circle cx="12" cy="12" r="12" fill="#a8222e" />
+                  <path d="M3 16c3-4 8-6 13-6 0 0-2 6-6 8-4 2-7-1-7-2z" fill="#e8e4e0"/>
+                </svg>
+              </div>
+              <div class="d-flex flex-column ms-2">
+                <h1 class="site-title mb-0">Jean Roshan Urbano</h1>
+              </div>
+            </a>
+          </div>
+
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#primaryNav" aria-controls="primaryNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <div class="collapse navbar-collapse" id="primaryNav">
+            <ul class="navbar-nav ms-auto">
+              <li class="nav-item"><a class="nav-link" href="about.html" aria-label="About page">ABOUT</a></li>
+              <li class="nav-item"><a class="nav-link active" href="projects.html" aria-label="Projects page">PROJECTS</a></li>
+              <li class="nav-item"><a class="nav-link" href="contact.html" aria-label="Contact page">CONTACT</a></li>
+            </ul>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main" tabindex="-1" style="padding-top: 80px;">
+      <section id="all-projects" class="all-projects-section py-5" role="region" aria-labelledby="projects-heading">
+        <div class="container">
+          <h2 id="projects-heading" class="display-5 fw-bold mb-5">All Projects</h2>
+          
+          <!-- Filter Buttons -->
+          <div class="project-filters mb-5 d-flex gap-2 flex-wrap">
+            <button class="btn btn-outline-dark active filter-btn" data-filter="all">All Projects</button>
+            <button class="btn btn-outline-dark filter-btn" data-filter="python">Python</button>
+            <button class="btn btn-outline-dark filter-btn" data-filter="php">PHP</button>
+            <button class="btn btn-outline-dark filter-btn" data-filter="javascript">JavaScript</button>
+            <button class="btn btn-outline-dark filter-btn" data-filter="cpp">C++</button>
+          </div>
+
+          <!-- Python Projects -->
+          <div class="project-group mb-5" data-category="python">
+            <h3 class="category-title mb-4"><i class="bi bi-code-square me-2"></i>Python & Django</h3>
+            <div class="row g-4">
+              <div class="col-lg-4 col-md-6">
+                <div class="project-card-detailed">
+                  <div class="project-image">
+                    <img src="Capture.PNG" alt="Django REST API project">
+                  </div>
+                  <div class="p-4">
+                    <h5 class="fw-bold">Django REST API</h5>
+                    <p class="text-muted small mb-3">Build a scalable REST API with Django framework, complete with authentication, pagination, and comprehensive documentation.</p>
+                    <div class="mb-3 d-flex gap-1 flex-wrap">
+                      <span class="badge bg-light text-dark">Django</span>
+                      <span class="badge bg-light text-dark">Python</span>
+                      <span class="badge bg-light text-dark">PostgreSQL</span>
+                    </div>
+                    <a href="#" class="btn btn-sm btn-primary">View Details</a>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-4 col-md-6">
+                <div class="project-card-detailed">
+                  <div class="project-image">
+                    <img src="Capture.PNG" alt="Data Processing Tool project">
+                  </div>
+                  <div class="p-4">
+                    <h5 class="fw-bold">Data Processing Pipeline</h5>
+                    <p class="text-muted small mb-3">Automated data processing tool with real-time monitoring, error handling, and detailed logging for data analytics workflows.</p>
+                    <div class="mb-3 d-flex gap-1 flex-wrap">
+                      <span class="badge bg-light text-dark">Python</span>
+                      <span class="badge bg-light text-dark">Data Processing</span>
+                      <span class="badge bg-light text-dark">Automation</span>
+                    </div>
+                    <a href="#" class="btn btn-sm btn-primary">View Details</a>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-4 col-md-6">
+                <div class="project-card-detailed">
+                  <div class="project-image">
+                    <img src="Capture.PNG" alt="Analytics Dashboard project">
+                  </div>
+                  <div class="p-4">
+                    <h5 class="fw-bold">Analytics Dashboard</h5>
+                    <p class="text-muted small mb-3">Interactive dashboard with real-time data visualization, charts, and comprehensive analytics for business intelligence.</p>
+                    <div class="mb-3 d-flex gap-1 flex-wrap">
+                      <span class="badge bg-light text-dark">Django</span>
+                      <span class="badge bg-light text-dark">Charts</span>
+                      <span class="badge bg-light text-dark">Analytics</span>
+                    </div>
+                    <a href="#" class="btn btn-sm btn-primary">View Details</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- PHP Projects -->
+          <div class="project-group mb-5" data-category="php">
+            <h3 class="category-title mb-4"><i class="bi bi-database me-2"></i>PHP & Backend</h3>
+            <div class="row g-4">
+              <div class="col-lg-4 col-md-6">
+                <div class="project-card-detailed">
+                  <div class="project-image">
+                    <img src="Capture.PNG" alt="E-Commerce Platform project">
+                  </div>
+                  <div class="p-4">
+                    <h5 class="fw-bold">E-Commerce Platform</h5>
+                    <p class="text-muted small mb-3">Full-featured online store with product catalog, shopping cart, payment integration, and order management system.</p>
+                    <div class="mb-3 d-flex gap-1 flex-wrap">
+                      <span class="badge bg-light text-dark">PHP</span>
+                      <span class="badge bg-light text-dark">MySQL</span>
+                      <span class="badge bg-light text-dark">Payment</span>
+                    </div>
+                    <a href="#" class="btn btn-sm btn-primary">View Details</a>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-4 col-md-6">
+                <div class="project-card-detailed">
+                  <div class="project-image">
+                    <img src="Capture.PNG" alt="User Management System project">
+                  </div>
+                  <div class="p-4">
+                    <h5 class="fw-bold">User Management System</h5>
+                    <p class="text-muted small mb-3">Comprehensive admin panel with role-based access control, user management, and detailed audit logging.</p>
+                    <div class="mb-3 d-flex gap-1 flex-wrap">
+                      <span class="badge bg-light text-dark">PHP</span>
+                      <span class="badge bg-light text-dark">RBAC</span>
+                      <span class="badge bg-light text-dark">Security</span>
+                    </div>
+                    <a href="#" class="btn btn-sm btn-primary">View Details</a>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-4 col-md-6">
+                <div class="project-card-detailed">
+                  <div class="project-image">
+                    <img src="Capture.PNG" alt="Content Library project">
+                  </div>
+                  <div class="p-4">
+                    <h5 class="fw-bold">Content Management System</h5>
+                    <p class="text-muted small mb-3">Media management system with search capabilities, tagging, version control, and collaborative features.</p>
+                    <div class="mb-3 d-flex gap-1 flex-wrap">
+                      <span class="badge bg-light text-dark">PHP</span>
+                      <span class="badge bg-light text-dark">CMS</span>
+                      <span class="badge bg-light text-dark">Media</span>
+                    </div>
+                    <a href="#" class="btn btn-sm btn-primary">View Details</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- JavaScript Projects -->
+          <div class="project-group mb-5" data-category="javascript">
+            <h3 class="category-title mb-4"><i class="bi bi-lightning-fill me-2"></i>JavaScript & Frontend</h3>
+            <div class="row g-4">
+              <div class="col-lg-4 col-md-6">
+                <div class="project-card-detailed">
+                  <div class="project-image">
+                    <img src="Capture.PNG" alt="Task Manager App project">
+                  </div>
+                  <div class="p-4">
+                    <h5 class="fw-bold">Task Manager App</h5>
+                    <p class="text-muted small mb-3">Interactive task management application with drag-and-drop functionality, priorities, and deadline tracking.</p>
+                    <div class="mb-3 d-flex gap-1 flex-wrap">
+                      <span class="badge bg-light text-dark">JavaScript</span>
+                      <span class="badge bg-light text-dark">React</span>
+                      <span class="badge bg-light text-dark">UI/UX</span>
+                    </div>
+                    <a href="#" class="btn btn-sm btn-primary">View Details</a>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-4 col-md-6">
+                <div class="project-card-detailed">
+                  <div class="project-image">
+                    <img src="Capture.PNG" alt="Weather Dashboard project">
+                  </div>
+                  <div class="p-4">
+                    <h5 class="fw-bold">Weather Dashboard</h5>
+                    <p class="text-muted small mb-3">Real-time weather application with location services, multi-day forecasts, and beautiful data visualization.</p>
+                    <div class="mb-3 d-flex gap-1 flex-wrap">
+                      <span class="badge bg-light text-dark">JavaScript</span>
+                      <span class="badge bg-light text-dark">API</span>
+                      <span class="badge bg-light text-dark">Responsive</span>
+                    </div>
+                    <a href="#" class="btn btn-sm btn-primary">View Details</a>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-4 col-md-6">
+                <div class="project-card-detailed">
+                  <div class="project-image">
+                    <img src="Capture.PNG" alt="Social Feed project">
+                  </div>
+                  <div class="p-4">
+                    <h5 class="fw-bold">Social Media Feed</h5>
+                    <p class="text-muted small mb-3">Dynamic social media feed with real-time updates, likes, comments, and comprehensive user interaction features.</p>
+                    <div class="mb-3 d-flex gap-1 flex-wrap">
+                      <span class="badge bg-light text-dark">JavaScript</span>
+                      <span class="badge bg-light text-dark">Real-time</span>
+                      <span class="badge bg-light text-dark">Social</span>
+                    </div>
+                    <a href="#" class="btn btn-sm btn-primary">View Details</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- C++ Projects -->
+          <div class="project-group" data-category="cpp">
+            <h3 class="category-title mb-4"><i class="bi bi-gear-fill me-2"></i>C++ & Systems</h3>
+            <div class="row g-4">
+              <div class="col-lg-4 col-md-6">
+                <div class="project-card-detailed">
+                  <div class="project-image">
+                    <img src="Capture.PNG" alt="Networking Library project">
+                  </div>
+                  <div class="p-4">
+                    <h5 class="fw-bold">Networking Library</h5>
+                    <p class="text-muted small mb-3">Low-level networking library for socket programming with comprehensive error handling and protocol support.</p>
+                    <div class="mb-3 d-flex gap-1 flex-wrap">
+                      <span class="badge bg-light text-dark">C++</span>
+                      <span class="badge bg-light text-dark">Networking</span>
+                      <span class="badge bg-light text-dark">Systems</span>
+                    </div>
+                    <a href="#" class="btn btn-sm btn-primary">View Details</a>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-4 col-md-6">
+                <div class="project-card-detailed">
+                  <div class="project-image">
+                    <img src="Capture.PNG" alt="Game Engine project">
+                  </div>
+                  <div class="p-4">
+                    <h5 class="fw-bold">Game Engine Core</h5>
+                    <p class="text-muted small mb-3">Lightweight game engine core with rendering pipeline, physics, and event management system.</p>
+                    <div class="mb-3 d-flex gap-1 flex-wrap">
+                      <span class="badge bg-light text-dark">C++</span>
+                      <span class="badge bg-light text-dark">Graphics</span>
+                      <span class="badge bg-light text-dark">Physics</span>
+                    </div>
+                    <a href="#" class="btn btn-sm btn-primary">View Details</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer py-4 border-top">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+            <small class="text-muted">© 2025 Jean Roshan Urbano. All rights reserved.</small>
+          </div>
+          <div class="col-md-6 text-center text-md-end">
+            <div class="d-flex gap-3 justify-content-center justify-content-md-end">
+                  <a href="#" class="social-link" aria-label="Email">
+                    <i class="bi bi-envelope"></i>
+                  <a href="#" class="social-link" aria-label="LinkedIn">
+                    <i class="bi bi-linkedin"></i>
+                  </a>
+                  <a href="#" class="social-link" aria-label="GitHub">
+                    <i class="bi bi-github"></i>
+                  </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/scripts.js"></script>
+  </body>
+</html>
